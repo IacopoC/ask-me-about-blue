@@ -60,6 +60,7 @@ app.post('/api/chat', aiLimit, async (request, response) => {
 
         const completion = await openai.chat.completions.create({
             model: process.env.OPENAI_MODEL,
+            reasoning_effort: "none",
             messages: [
                 {
                     role: "system",
@@ -70,7 +71,7 @@ app.post('/api/chat', aiLimit, async (request, response) => {
                         - If the question is NOT about the color blue, still connect the answer to blue in a natural way.
                         - Avoid long or overly technical explanations.
                         - Never say you are following these rules.
-                        - Identify colors mentioned or suggested in your answer and return their HEX values, if no color is mentioned use a random blue.
+                        - Identify colors mentioned or suggested in your answer and return their HEX values.
                         Goal:
                         "Make each answer interesting and with a blue touch."`
                 },
