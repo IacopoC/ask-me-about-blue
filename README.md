@@ -11,7 +11,7 @@ This project was created as a **demo** to practice OpenAI Api, Vue 3 and Express
 - Chat saves the conversation in localstorage
 - Examples of colors and palettes available in the assistant's response
 - Button, modal window to delete current conversation
-- Color copying in hex format
+- Color copying in Hexadecimal (hex) format
 
 ### Dependencies
 - [Vue](https://vuejs.org/)
@@ -23,6 +23,7 @@ This project was created as a **demo** to practice OpenAI Api, Vue 3 and Express
 - [Express Rate Limit](https://www.npmjs.com/package/express-rate-limit)
 - [Nodemon](https://www.npmjs.com/package/nodemon)
 - [Jsdom](https://www.npmjs.com/package/jsdom)
+- [Zod](https://www.npmjs.com/package/zod)
 
 ### API
 - [Openai](https://openai.com/it-IT/api/) - Api key required
