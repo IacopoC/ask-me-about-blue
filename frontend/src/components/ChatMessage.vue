@@ -2,7 +2,7 @@
 import ChatMessageClear from "@/components/ChatMessageClear.vue";
 import { sendMessage } from "@/services/chatApi.js";
 import { ref, watch, onMounted, nextTick } from "vue";
-import { Send, Copy } from "@lucide/vue";
+import { Send, Copy, Loader } from "@lucide/vue";
 import { useClipboard } from "@/composables/useClipboard.js";
 
 const messages = ref([]);
@@ -94,7 +94,7 @@ const { copiedText, error, copy, isSupported } = useClipboard()
     </div>
       </div>
   </div>
-  <p v-if="loading" class="thinking">I'm thinking...(it may take a while, cold start!)</p>
+  <h3 v-if="loading" class="thinking"><Loader class="loader" />I'm thinking...(it may take a while, cold start!) <Loader class="loader" /></h3>
   </div>
   <form class="chat-input" @submit.prevent="handleSubmit">
   <input type="text" id="chat-message" ref="inputRef" v-model="messagesInput" name="message" placeholder="Write something about blue...">
@@ -175,6 +175,10 @@ const { copiedText, error, copy, isSupported } = useClipboard()
 
 .thinking {
   animation: thinking-pulse 1.8s ease-in-out infinite;
+}
+
+.loader {
+  margin: 0 20px;
 }
 
 @keyframes thinking-pulse {
