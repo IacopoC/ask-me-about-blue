@@ -44,8 +44,10 @@ onMounted(() => {
   background-color: #13293D;
 }
 
-.title-site {
-  padding: 0 2.5%;
+@media (min-width:768px) {
+  .title-site {
+    padding: 0 2.5%;
+  }
 }
 
 .nav li {

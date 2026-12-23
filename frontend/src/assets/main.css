@@ -44,6 +44,12 @@ button:hover {
   padding: 0 0 10px 0;
 }
 
+@media (max-width: 767px) {
+  .nav {
+    padding: 0;
+  }
+}
+
 .left-sidebar-grid {
   display:grid;
   height: 100vh;
