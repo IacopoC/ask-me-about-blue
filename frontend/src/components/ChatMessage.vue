@@ -8,7 +8,6 @@ import { useClipboard } from "@/composables/useClipboard.js";
 const messages = ref([]);
 const messagesInput = ref("");
 const loading = ref(false);
-const inputRef = ref(null);
 const chatWrapper = ref(null);
 
 onMounted(() => {
@@ -48,7 +47,6 @@ async function handleSubmit() {
 
    } finally {
      loading.value = false;
-     inputRef.value?.focus();
   }
 }
 
@@ -97,7 +95,7 @@ const { copiedText, error, copy, isSupported } = useClipboard()
   <h3 v-if="loading" class="thinking"><Loader class="loader" />I'm thinking...(it may take a while, cold start!) <Loader class="loader" /></h3>
   </div>
   <form class="chat-input" @submit.prevent="handleSubmit">
-  <input type="text" id="chat-message" ref="inputRef" v-model="messagesInput" name="message" placeholder="Write something about blue...">
+  <input type="text" id="chat-message" v-model="messagesInput" name="message" placeholder="Write something about blue...">
   <button type="submit" class="submit-button" :disabled="loading">Send <Send :size="22"/></button>
   </form>
     <ChatMessageClear @clearChat="handleClearChat" />
