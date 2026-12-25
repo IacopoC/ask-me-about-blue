@@ -15,7 +15,7 @@ This project was created as a **demo** to practice OpenAI Api, Vue 3 and Express
 
 ### Dependencies
 - [Vue](https://vuejs.org/)
-- [Google Fonts Sans](https://fonts.google.com/specimen/Indie+Flower)
+- [Google Fonts Sans](https://fonts.google.com/specimen/Sniglet)
 - [Express.js](https://expressjs.com/)
 - [Vitest](https://vitest.dev/)
 - [Vue Router](https://router.vuejs.org/)
