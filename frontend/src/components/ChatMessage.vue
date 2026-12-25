@@ -92,7 +92,7 @@ const { copiedText, error, copy, isSupported } = useClipboard()
     </div>
       </div>
   </div>
-  <h3 v-if="loading" class="thinking"><Loader class="loader" />I'm thinking...(it may take a while, cold start!) <Loader class="loader" /></h3>
+  <p v-if="loading" class="thinking">I'm thinking...(it may take a while, cold start!)<Loader class="loader" /></p>
   </div>
   <form class="chat-input" @submit.prevent="handleSubmit">
   <input type="text" id="chat-message" v-model="messagesInput" name="message" placeholder="Write something about blue...">
@@ -176,7 +176,7 @@ const { copiedText, error, copy, isSupported } = useClipboard()
 }
 
 .loader {
-  margin: 0 20px;
+  margin: 0 5px;
 }
 
 @keyframes thinking-pulse {
